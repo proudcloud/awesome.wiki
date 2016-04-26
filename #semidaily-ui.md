@@ -2,6 +2,11 @@
 
 > <img src='https://files.slack.com/files-pri/T025KTLQW-F13MBGPQX/daily_ui_1.jpg?pub_secret=c1d85ef92d' width='400'>
 
+- Vic http://codepen.io/victorsolis/pen/VaraRv?editors=1100
+- Roan https://codepen.io/raconcepcion/pen/WwXjXO?editors=1100
+- Rick http://codepen.io/rickdtrick/pen/MyOoMW?editors=1100
+- Sam https://codepen.io/samrosecruz/pen/EKbWwv?editors=1100
+
 ## Day 2
 
 > <img src='https://files.slack.com/files-pri/T025KTLQW-F0Y4M1CL8/daily-ui-2.jpg?pub_secret=4b5a6ee69a' width='400'>
