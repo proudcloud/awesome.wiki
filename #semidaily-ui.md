@@ -1,3 +1,7 @@
+## Day 1
+
+> <img src='https://files.slack.com/files-pri/T025KTLQW-F13MBGPQX/daily_ui_1.jpg?pub_secret=c1d85ef92d' width='400'>
+
 ## Day 2
 
 > <img src='https://files.slack.com/files-pri/T025KTLQW-F0Y4M1CL8/daily-ui-2.jpg?pub_secret=4b5a6ee69a' width='400'>
@@ -10,6 +14,8 @@
 - Sam http://codepen.io/samrosecruz/pen/QNOYav?editors=1100
 
 ## Day 3
+
+> <img src='https://files.slack.com/files-pri/T025KTLQW-F13MP3STC/daily-ui-3.jpg?pub_secret=34101d629b' width='400'>
 
 - Starting point http://codepen.io/samrosecruz/pen/VayebQ
 - Oni http://codepen.io/Oshni/pen/ZWvboN?editors=1100
