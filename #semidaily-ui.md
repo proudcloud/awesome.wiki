@@ -42,3 +42,10 @@
 > <img src='https://files.slack.com/files-pri/T025KTLQW-F13BFN62D/pasted_image_at_2016_04_25_01_45_pm.png?pub_secret=c081b07953' width='400'>
 
 - Carding http://codepen.io/richardneililagan/pen/dMqYaj
+
+## Day 6
+
+> <img src='https://files.slack.com/files-pri/T025KTLQW-F13Q1M0E6/screen_shot_2016-04-26_at_7.21.18_pm.png?pub_secret=0618f2d4b6' width='400'>
+
+- Starting point http://codepen.io/rstacruz/pen/EKeMxV
+- Rico http://codepen.io/rstacruz/pen/aNaMbd?editors=0100
