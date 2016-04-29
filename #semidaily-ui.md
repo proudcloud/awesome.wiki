@@ -49,3 +49,5 @@
 
 - Starting point http://codepen.io/rstacruz/pen/EKeMxV
 - Rico http://codepen.io/rstacruz/pen/aNaMbd?editors=0100
+- Carding (1) http://codepen.io/richardneililagan/full/YqOYbz/
+- Carding (2) http://codepen.io/richardneililagan/full/oxPVzW/
