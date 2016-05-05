@@ -51,3 +51,12 @@
 - Rico http://codepen.io/rstacruz/pen/aNaMbd?editors=0100
 - Carding (1) http://codepen.io/richardneililagan/full/YqOYbz/
 - Carding (2) http://codepen.io/richardneililagan/full/oxPVzW/
+
+## Day 7
+
+> <img src='https://slack-files.com/T025KTLQW-F16AAUVGW-162282b526' width='400'>
+
+- Mark Steve http://codepen.io/marksteve/full/EKGbGa/
+- Joko http://codepen.io/jaunesarmiento/full/GZPyjd/
+- Carding http://codepen.io/richardneililagan/full/MyZrqy/
+- Rico http://codepen.io/rstacruz/full/oxJqNv/
