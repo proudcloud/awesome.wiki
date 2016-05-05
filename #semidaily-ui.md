@@ -54,7 +54,7 @@
 
 ## Day 7
 
-> <img src='https://slack-files.com/T025KTLQW-F16AAUVGW-162282b526' width='400'>
+> <img src='https://files.slack.com/files-pri/T025KTLQW-F16AAUVGW/playlist-card.jpg?pub_secret=162282b526' width='400'>
 
 - Mark Steve http://codepen.io/marksteve/full/EKGbGa/
 - Joko http://codepen.io/jaunesarmiento/full/GZPyjd/
