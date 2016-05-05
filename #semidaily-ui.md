@@ -60,3 +60,4 @@
 - Joko http://codepen.io/jaunesarmiento/full/GZPyjd/
 - Carding http://codepen.io/richardneililagan/full/MyZrqy/
 - Rico http://codepen.io/rstacruz/full/oxJqNv/
+- Sam http://codepen.io/samrosecruz/pen/GZPxOm?editors=1100
