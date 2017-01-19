@@ -61,3 +61,9 @@
 - Carding http://codepen.io/richardneililagan/full/MyZrqy/
 - Rico http://codepen.io/rstacruz/full/oxJqNv/
 - Sam http://codepen.io/samrosecruz/pen/GZPxOm?editors=1100
+
+## Day 8
+
+> <img src='https://files.slack.com/files-pri/T025KTLQW-F3CR8FETG/tokyo.png?pub_secret=17d9ed4598' width='400'>
+
+- Dex http://codepen.io/schnittka/pen/MbXjPd
