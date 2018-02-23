@@ -1,5 +1,3 @@
-### Ghost platform integration into Ubuntu 16.04 + Nginx
-
 Update package source & install Nginx.
 ```
 $ sudo apt-get update
