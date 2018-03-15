@@ -251,6 +251,16 @@ $ touch config/environments/staging.rb
 $ cp config/environments/production.rb config/environments/staging.rb
 ```
 
+generate secret_key_base
+```
+$ rake secret
+```
+
+copy the generated secret_key_base above into `configs/secret.yml`
+```
+staging: <secret_key_base_here>
+```
+
 Initialize deploy
 ```
 $ cap staging deploy:initial
