@@ -245,6 +245,12 @@ set :stage, :production
 set :branch, :master
 ```
 
+config/environments/staging.rb
+```
+$ touch config/environments/staging.rb
+$ cp config/environments/production.rb config/environments/staging.rb
+```
+
 Initialize deploy
 ```
 $ cap staging deploy:initial
