@@ -16,7 +16,7 @@ yarn init
 yarn add react react-dom
 ```
 
- Install Webpack:
+ Install Webpack (as devDependencies):
 ```
 yarn add webpack webpack-dev-server webpack-cli -D
 ```
