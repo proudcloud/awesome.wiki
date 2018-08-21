@@ -50,7 +50,7 @@ Follow this structure for your project:
 - build/
    - index.html
 - src/
-- index.js
+   - index.js
 - webpack.config.js
 ```
 
