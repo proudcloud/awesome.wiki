@@ -73,7 +73,7 @@ module.exports = {
   devtool: 'inline-source-map',
   devServer: {
     contentBase: './build',
-    port: 3000
+    port: 3003
   },  
   module: {
     rules: [
