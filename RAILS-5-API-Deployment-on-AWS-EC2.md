@@ -153,6 +153,7 @@ set :log_level,     :debug
 set :keep_releases, 5
  
 ## Linked Files & Directories (Default None):
+set :linked_files, %w{ config/secrets.yml config/mongoid.yml config/application.yml config/sidekiq.yml }
 set :linked_dirs,  %w{ log tmp/pids tmp/cache tmp/sockets vendor/bundle public/system }
  
 namespace :puma do
@@ -289,6 +290,5 @@ $ rbenv rehash
 ```
 $ RAILS_ENV=staging bundle exec rails console
 ```
-
 
 
