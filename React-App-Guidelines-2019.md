@@ -1,10 +1,9 @@
-# Proposed React app structure for 2019
 
  - Use [create-react-app](https://github.com/facebook/create-react-app) to setup your React project
  - Override create-react-app webpack configs without ejecting using [react-rewired](https://github.com/timarney/react-app-rewired).
 > If you really need to customize the webpack configs, use the [eject script](https://facebook.github.io/create-react-app/docs/available-scripts#npm-run-eject)
  - Use Apollo for API Integration ([apollo-link-rest](https://www.apollographql.com/docs/link/links/rest/)) & State management ([apollo-link-state](https://www.apollographql.com/docs/link/links/state/))
- - File structure
+ - Proposed File structure with Apollo client
 ```
 my-app
 |── README.md
