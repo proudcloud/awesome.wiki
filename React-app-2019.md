@@ -54,8 +54,8 @@ my-app
     └──  containers
         └── app <-- the main app
         │   ├── index.js <-- contains the route of the app
-        │   ├── layout
-        │   │    ├── index.js
+        │   ├── layout <-- wraps the modules with the layout
+        │   │    ├── index.js 
         │   │    ├── index.scss
         │   │    ├── Footer.js
         │   │    ├── Footer.scss
