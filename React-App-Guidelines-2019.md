@@ -312,3 +312,23 @@ class YourComponent extends Component {
 ```
 
 # React Hooks
+
+Reusing the state
+```
+import { useState } from 'react'
+
+const useForm = () => {
+  const [inputs, setInputs] = useState({})
+  const [errors, setErrors] = useState({})
+  const [isSubmitting, setIsSubmitting] = useState(false)
+
+  return {
+    inputs,
+    errors,
+    isSubmitting,
+    setInputs,
+    setErrors,
+    setIsSubmitting,
+  }
+}
+```
