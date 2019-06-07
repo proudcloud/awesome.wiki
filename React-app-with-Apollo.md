@@ -1,5 +1,5 @@
 
-- Use Apollo for API Integration (apollo-link-rest) & State management (apollo-link-state)
+- Use Apollo for API Integration [(apollo-link-rest)](https://www.apollographql.com/docs/link/links/rest/) & State management [(apollo-link-state)](https://www.apollographql.com/docs/link/links/state/)
  - Proposed File structure with Apollo:
 ```
 my-app
