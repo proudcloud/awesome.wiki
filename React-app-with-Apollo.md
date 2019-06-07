@@ -1,4 +1,6 @@
 
+# Set up 
+
 - Use Apollo for API Integration [(apollo-link-rest)](https://www.apollographql.com/docs/link/links/rest/) & State management [(apollo-link-state)](https://www.apollographql.com/docs/link/links/state/)
  - Proposed File structure with Apollo:
 ```
