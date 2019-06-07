@@ -87,6 +87,4 @@ my-app
 
 ```
 
-Read more about [apollo-link-rest](Read more on apollo-link-rest here
-
-)
+Read more about [apollo-link-rest](https://www.apollographql.com/docs/link/links/rest/)
