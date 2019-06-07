@@ -1,3 +1,11 @@
+# Why use Apollo for API integration
+
+ - When Apollo fetches data *(e.g. `/v1/profile/`)*. It caches the fetched data.
+ - So the second time you make another query of *(e.g. `/v1/profile/`)* , It'll get the data from the cache instead. If it's still hasn't changed.
+ - Fetched data from the Apollo can be mapped to props, so that any component that are using it, will re-render everytime there are changes.
+ - Apollo client has only 2 API Call types:
+   - `Query` - this is the GET method in RESTful.
+   - `Mutation` - this is POST, PATCH/PUT, DELETE method in RESTful.
 
 # Set up 
 
@@ -78,3 +86,7 @@ my-app
 
 
 ```
+
+Read more about [apollo-link-rest](Read more on apollo-link-rest here
+
+)
